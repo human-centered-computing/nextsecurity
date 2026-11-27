@@ -1,5 +1,7 @@
 # NextSecurity
 
+[English](README.md) · [Türkçe](README.tr.md)
+
 **Independent testing, quality verification and cybersecurity workspace for Human-Centered Computing (HCC).**
 
 ## What is NextSecurity?
