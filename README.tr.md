@@ -1,6 +1,6 @@
-# NextSecurity
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+# NextSecurity
 
 **Human-Centered Computing (HCC) için bağımsız test, kalite doğrulama ve siber güvenlik çalışma alanı.**
 
